@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: 'logo';
+    src: url('../font/fonts/Insaniburger\ Regular.ttf');
+}
+
+@font-face {
+  font-family: 'flame-regular';
+  src: url('../font/fonts/fonnts.com-FlameSans.otf')
+}
+
+@font-face {
+  font-family: 'flame-bold';
+  src: url('../font/fonts/fonnts.com-FlameBold.otf')
+}
+
+@theme {
+    --color-brown: #502314;
+    --color-cream: #f8f1e7;
+    --color-orange: #d62300;
+
+  --font-logo: "logo", system-ui, sans-serif;
+  --font-flame-regular: "flame-regular", system-ui, sans-serif;
+  --font-flame-bold: "flame-bold", system-ui, sans-serif;
+}   
